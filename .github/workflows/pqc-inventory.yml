@@ -1,4 +1,4 @@
-name: AEGIS-PQ Marketplace integration
+name: SNARG-PQ Marketplace integration
 on:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
 
       - name: Scan PQC-only Rust manifest
         id: pqc
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/pqc-only
 
