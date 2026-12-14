@@ -34,7 +34,7 @@ jobs:
 
       - name: Scan classical-only Rust manifest
         id: classical
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/classical-only
 
@@ -50,7 +50,7 @@ jobs:
 
       - name: Scan mixed Rust manifest
         id: mixed
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/mixed
 
@@ -65,7 +65,7 @@ jobs:
           python3 -c 'import json,os; d=json.load(open(os.environ["REPORT"])); assert d["counts"] == {"post_quantum": 1, "selected_classical_public_key": 2}'
 
       - name: PQC-only policy gate succeeds
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/pqc-only
           fail-on-classical: true
@@ -73,7 +73,7 @@ jobs:
       - name: Classical policy gate is expected to fail
         id: classical-policy
         continue-on-error: true
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/classical-only
           fail-on-classical: true
@@ -87,7 +87,7 @@ jobs:
       - name: Mixed policy gate is expected to fail
         id: mixed-policy
         continue-on-error: true
-        uses: Subh10/Subh10-aegis-pq@v0.1.0
+        uses: Subh10/SNARG-PQ@v0.1.0
         with:
           path: examples/mixed
           fail-on-classical: true
