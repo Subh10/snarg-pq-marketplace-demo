@@ -1,6 +1,6 @@
 # SNARG-PQ Marketplace Action — Integration Demo
 
-This public demo exercises the released GitHub Action **[SNARG-PQ Rust PQC Inventory](https://github.com/marketplace/actions/aegis-pq-rust-pqc-inventory)** from a repository separate from the Action source.
+This public demo exercises the released GitHub Action **SNARG-PQ Rust PQC Inventory** from a repository separate from the Action source. Find the current [SNARG-PQ Marketplace listing](https://github.com/marketplace?type=actions&query=SNARG-PQ).
 
 SNARG-PQ's broader product objective is a unified cybersecurity intelligence platform for sovereign institutions and large enterprises. Its strategic workstreams include cryptographic posture management, AI AppSec and cybersecurity intelligence, active security telemetry (including AI-agent threat detection), enterprise governance, and approval-controlled security operations orchestration.
 
@@ -26,4 +26,4 @@ This is a package-name inventory, not a cryptographic audit. It does not inspect
 
 This demo does not implement or demonstrate runtime security telemetry, AI-agent threat detection, AI AppSec/AI SOC, a hosted multi-tenant service, enterprise governance, or automated response orchestration.
 
-See the [SNARG-PQ source](https://github.com/Subh10/SNARG-PQ) and [Marketplace listing](https://github.com/marketplace/actions/aegis-pq-rust-pqc-inventory).
+See the [SNARG-PQ source](https://github.com/Subh10/SNARG-PQ).
